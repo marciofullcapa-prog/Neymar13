@@ -1,0 +1,9 @@
+name: RDP
+# rdp by joywardanaa modificar
+on:
+workflow_dispatch
+jobs:
+runs-on: windows-latest
+timeout-minutes: 3600
+steps:
+-name: configure core rápido
